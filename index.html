@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>โรงเรียนบูกิตประชาอุปถัมภ์</title>
+    <style>
+      :root {
+        --green-900: #0f4d2e;
+        --green-800: #16663d;
+        --green-700: #1f7a48;
+        --green-600: #2a9a5d;
+        --green-500: #4ec07d;
+        --green-200: #dff7e8;
+        --green-100: #f2fff6;
+        --white: #ffffff;
+        --text: #1d2a20;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, sans-serif;
+        background: linear-gradient(180deg, var(--green-100) 0%, #f8fff9 100%);
+        color: var(--text);
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      .topbar {
+        background: var(--green-900);
+        color: var(--white);
+        padding: 18px 0;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      }
+
+      .topbar .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .brand {
+        font-size: 1.3rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+
+      nav {
+        display: flex;
+        gap: 24px;
+        flex-wrap: wrap;
+      }
+
+      nav a {
+        color: var(--white);
+        text-decoration: none;
+        font-weight: 600;
+        opacity: 0.9;
+      }
+
+      nav a:hover {
+        opacity: 1;
+      }
+
+      .hero {
+        min-height: 78vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 60px 0;
+        background:
+          radial-gradient(circle at top, rgba(78, 192, 125, 0.25), transparent 35%),
+          linear-gradient(135deg, rgba(22, 102, 61, 0.1), rgba(42, 154, 93, 0.08));
+      }
+
+      .hero-box {
+        background: rgba(255, 255, 255, 0.82);
+        border: 1px solid rgba(22, 102, 61, 0.12);
+        backdrop-filter: blur(2px);
+        border-radius: 28px;
+        box-shadow: 0 18px 40px rgba(15, 77, 46, 0.12);
+        padding: 52px 40px;
+        max-width: 900px;
+        text-align: center;
+      }
+
+      .tag {
+        display: inline-block;
+        background: var(--green-200);
+        color: var(--green-800);
+        padding: 8px 18px;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: 0.9rem;
+        margin-bottom: 18px;
+      }
+
+      h1 {
+        margin: 0 0 18px;
+        font-size: clamp(2.3rem, 5vw, 4.2rem);
+        color: var(--green-900);
+        line-height: 1.15;
+      }
+
+      .welcome {
+        color: var(--green-700);
+        font-weight: 800;
+      }
+
+      .school-name {
+        font-size: clamp(1.4rem, 3vw, 2.5rem);
+        font-weight: 800;
+        margin: 10px 0 12px;
+        color: var(--green-800);
+      }
+
+      .address {
+        font-size: 1.1rem;
+        color: var(--text);
+        line-height: 1.8;
+        margin-top: 16px;
+      }
+
+      .cta {
+        margin-top: 30px;
+        display: inline-block;
+        background: linear-gradient(135deg, var(--green-700), var(--green-500));
+        color: var(--white);
+        text-decoration: none;
+        padding: 14px 28px;
+        border-radius: 999px;
+        font-weight: 700;
+        box-shadow: 0 10px 25px rgba(31, 122, 72, 0.25);
+      }
+
+      .stats {
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(140px, 1fr));
+        gap: 18px;
+      }
+
+      .stat {
+        background: var(--green-100);
+        border: 1px solid rgba(17, 85, 52, 0.1);
+        border-radius: 18px;
+        padding: 22px 16px;
+      }
+
+      .stat strong {
+        display: block;
+        font-size: 1.8rem;
+        color: var(--green-800);
+      }
+
+      .stat span {
+        color: var(--text);
+        font-weight: 600;
+      }
+
+      @media (max-width: 700px) {
+        .topbar .container {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        nav {
+          justify-content: center;
+        }
+
+        .hero-box {
+          padding: 36px 22px;
+        }
+
+        .stats {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container">
+        <div class="brand">โรงเรียนบูกิตประชาอุปถัมภ์</div>
+        <nav>
+          <a href="#">หน้าหลัก</a>
+          <a href="#">เกี่ยวกับเรา</a>
+          <a href="#">ข่าวสาร</a>
+          <a href="#">ติดต่อ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="hero">
+      <div class="container">
+        <div class="hero-box">
+          <div class="tag">School Welcome</div>
+          <h1><span class="welcome">ยินดีต้อนรับ</span></h1>
+          <div class="school-name">โรงเรียนบูกิตประชาอุปถัมภ์</div>
+          <div class="address">
+            อำเภอเจาะไอร้อง จังหวัดนราธิวาส<br />
+            สังคมศึกษาและการเรียนรู้เพื่ออนาคตที่สดใส
+          </div>
+          <a href="#" class="cta">เข้าชมเพิ่มเติม</a>
+
+          <div class="stats">
+            <div class="stat">
+              <strong>100%</strong>
+              <span>ความมุ่งมั่น</span>
+            </div>
+            <div class="stat">
+              <strong>24/7</strong>
+              <span>ความเอาใจใส่</span>
+            </div>
+            <div class="stat">
+              <strong>2026</strong>
+              <span>ปีการศึกษา</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
